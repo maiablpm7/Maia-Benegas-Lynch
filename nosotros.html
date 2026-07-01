@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nosotros</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header>
+    <a class="logo" href="index.html">tea connection</a>
+
+    <button id="boton" aria-label="Abrir menú">
+        <span class="material-symbols-outlined abrir">menu</span>
+        <span class="material-symbols-outlined cerrar">close</span>
+    </button>
+
+    <nav class="menu" id="menu">
+        <ul class="menu-items">
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="carta.html">Carta</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="reserva.html">Reserva</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li>
+                <a href="carrito.html" class="carrito">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                    <span id="contador-carrito">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="buscador">
+        <form action="#">
+            <input type="search" name="buscar" placeholder="Buscar">
+            <input type="submit" value="Buscar">
+        </form>
+    </div>
+</header>
+<main class="pagina-nosotros">
+
+    <section class="portada">
+        <img src="images/nosotros.webp" alt="">
+        <div class="titulo-portada">
+            <h1>Nosotros</h1>
+        </div>
+    </section>
+
+    <section class="historia">
+        <p>En Tea Connection nacimos en Buenos Aires en 2006 con la idea de crear un espacio diferente a las cafeterías tradicionales.
+            Queríamos acercar la cultura del té al público argentino, combinando sabores de distintas partes del mundo con una propuesta gastronómica fresca, saludable y moderna.</p>
+
+        <p>Desde el comienzo buscamos que cada local fuera un lugar cálido y tranquilo, pensado para disfrutar una pausa, reunirse o trabajar acompañado de una buena experiencia gastronómica. Con el tiempo, fuimos creciendo y expandiéndonos, manteniendo siempre nuestra identidad basada en el bienestar, la calidad y la conexión entre las personas.</p>
+
+    </section>
+
+    <section class="proceso">
+        <div class="paso">
+            <img src="images/nosotros1.webp" alt="">
+        </div>
+        <div class="paso">
+            <img src="images/nosotros2.webp" alt="">
+        </div>
+        <div class="paso">
+            <img src="images/nosotros3.jpg" alt="">
+        </div>
+    </section>
+
+    <div class="frase">
+        <p>“de la naturaleza, a tu taza...”</p>
+    </div>
+
+</main>
+
+<footer class="footer">
+    <div class="columna-footer">
+        <h2>tea connection</h2>
+        <p>Descubrí una forma más rica y consciente de disfrutar cada momento, con opciones pensadas para tu bienestar.</p>
+
+    </div>
+
+    <div class="columna-footer">
+
+        <h2>navegación</h2>
+
+        <ul>
+            <li><a href="index.html">inicio</a></li>
+            <li><a href="nosotros.html">nosotros</a></li>
+            <li><a href="carta.html">carta</a></li>
+            <li><a href="tienda.html">tienda</a></li>
+            <li><a href="reserva.html">reservas</a></li>
+            <li><a href="contacto.html">contacto</a></li>
+        </ul>
+
+    </div>
+
+    <div class="columna-footer">
+        <h2>contacto</h2>
+        <p>+54 11 4776-6410</p>
+        <p>11 6219-0534</p>
+        <p>info@teaconnection.com.ar</p>
+
+        <div class="redes-footer">
+            <a href="https://www.instagram.com/teaconnection/" target="_blank">
+                <img src="images/ig-footer.png" alt="instagram">
+            </a>
+
+        </div>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

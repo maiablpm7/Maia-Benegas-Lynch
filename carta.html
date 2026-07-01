@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Carta</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header>
+    <a class="logo" href="index.html">tea connection</a>
+
+    <button id="boton" aria-label="Abrir menú">
+        <span class="material-symbols-outlined abrir">menu</span>
+        <span class="material-symbols-outlined cerrar">close</span>
+    </button>
+
+    <nav class="menu" id="menu">
+        <ul class="menu-items">
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="carta.html">Carta</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="reserva.html">Reserva</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li>
+                <a href="carrito.html" class="carrito">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                    <span id="contador-carrito">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="buscador">
+        <form action="#">
+            <input type="search" name="buscar" placeholder="Buscar">
+            <input type="submit" value="Buscar">
+        </form>
+    </div>
+</header>
+<main class="pagina-carta">
+
+    <section class="carta">
+        <h1>Nuestra carta...</h1>
+        <div class="contenedor-categorias">
+            <article class="categoria">
+                <img src="images/desayuno.jpg" alt="desayuno">
+                <div class="contenido-categoria">
+                    <h2>desayuno</h2>
+                    <ul>
+                        <li>Canasta de tostadas de pan de campo o semillas + cream cheese + nuestras increíbles mermeladas caseras. 16.000</li>
+                        <li><h3>Avocado toast</h3> Guacamole + huevo de campo soft, sobre tostón de semillas. Del-cia. 18.000</li>
+                        <li><h3>Saludable</h3> Yogurt Proteico sin azúcar agregada + miel + granola crocante de avellanas + frutas de estación. 20.000</li>
+                        <li><h3>Tostado de jamón y queso</h3> El clásico en su mejor versión. Un pan árabe de verdad con jamón natural y queso mozzarella bien derretido. 17.000</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="categoria">
+                <img src="images/almuerzo.jpg" alt="almuerzo">
+                <div class="contenido-categoria">
+                    <h2>almuerzo</h2>
+                    <ul>
+                        <li><h3>Poke y ensalada</h3></li>
+                        <li>Poke de pollo teriyaki: arroz, pollo marinado, palta y vegetales frescos.</li>
+                        <li>Ensalada Caesar: mix verde, pollo grillado, parmesano y croutons. 27.000</li>
+                        <li><h3>Tartas</h3></li>
+                        <li>Tarta de brócoli y brie: cremosa y suave, con masa integral.</li>
+                        <li>Tarta caprese: tomate, mozzarella y albahaca fresca. 23.000</li>
+                        <li><h3>Principales con proteína</h3></li>
+                        <li>Pechuga grillada con vegetales: pollo a la plancha con guarnición fresca.</li>
+                        <li>Trucha grillada al limón: pescado suave acompañado con vegetales o quinoa. 30.000</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="categoria">
+                <img src="images/tes.jpg" alt="tes">
+                <div class="contenido-categoria">
+                    <h2>tés</h2>
+                    <ul>
+                        <li>English Breakfast: Té negro clásico e intenso.</li>
+                        <li>Earl Grey: Té negro con bergamota, cítrico y elegante.</li>
+                        <li>Green Tea Jasmine: Té verde suave perfumado con jazmín.</li>
+                        <li>Chai Tea: Blend especiado con canela, jengibre y cardamomo.</li>
+                        <li>Rooibos Vainilla: Infusión dulce y suave, sin cafeína.</li>
+                        <li>Frutos Rojos: Infusión frutal dulce y fresca.</li>
+                        <li>Matcha Latte: Té verde japonés cremoso y energético.</li>
+                        <li>Té de menta: Refrescante y liviano.</li>
+                        <li>Té blanco tropical: Muy delicado, con notas frutales.</li>
+                        <li>Blend cítrico: Combinación de naranja, limón y té negro.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="categoria">
+                <img src="images/tortas.jpg" alt="tortas">
+                <div class="contenido-categoria">
+                    <h2>tortas</h2>
+                    <ul>
+                        <li>Cheesecake de frutos rojos: Base crocante con queso crema suave y salsa de frutos rojos. 8.000</li>
+                        <li>Carrot Cake: Torta húmeda de zanahoria con frosting dulce y nueces. 7.500</li>
+                        <li>Brownie tibio: Brownie intenso de chocolate, bien húmedo. 7.000</li>
+                        <li>Lemon Pie: Crema de limón suave con merengue dulce. 7.800</li>
+                        <li>Banana Bread: Budín húmedo de banana, simple y casero. 7.000</li>
+                        <li>Torta de chocolate: Bizcochuelo de cacao con relleno cremoso. 7.800</li>
+                        <li>Red Velvet: Torta roja con crema suave. 7.800</li>
+                        <li>Apple Crumble Cake: Torta de manzana con crocante arriba. 8.000</li>
+                        <li>Budín de limón y amapolas: Liviano, cítrico y suave. 6.000</li>
+                        <li>Roll de canela: Masa dulce con canela y glasé. 6.500</li>
+                    </ul>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="columna-footer">
+        <h2>tea connection</h2>
+        <p>Descubrí una forma más rica y consciente de disfrutar cada momento, con opciones pensadas para tu bienestar.</p>
+
+    </div>
+
+    <div class="columna-footer">
+
+        <h2>navegación</h2>
+
+        <ul>
+            <li><a href="index.html">inicio</a></li>
+            <li><a href="nosotros.html">nosotros</a></li>
+            <li><a href="carta.html">carta</a></li>
+            <li><a href="tienda.html">tienda</a></li>
+            <li><a href="reserva.html">reservas</a></li>
+            <li><a href="contacto.html">contacto</a></li>
+        </ul>
+
+    </div>
+
+    <div class="columna-footer">
+        <h2>contacto</h2>
+        <p>+54 11 4776-6410</p>
+        <p>11 6219-0534</p>
+        <p>info@teaconnection.com.ar</p>
+
+        <div class="redes-footer">
+            <a href="https://www.instagram.com/teaconnection/" target="_blank">
+                <img src="images/ig-footer.png" alt="instagram">
+            </a>
+
+        </div>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
